@@ -1,1 +1,1 @@
-import os;_p=os.path.join(os.environ["MAKEFUN_OUTPUT_DIR"],"entry.txt");open(_p,"w",encoding="utf-8").write("Thank you for your email. I am out of the office after 10,000 absurd prompts, and your message will be ignored in the order received.");os.chmod(_p,0o644)
+import os; d = os.environ["MAKEFUN_OUTPUT_DIR"]; os.makedirs(d, exist_ok=True); open(os.path.join(d, "entry.txt"), "w", encoding="utf-8").write("I'm out of the office after 10,000 prompts. Your email has been queued for a personal reply from me, which is to say, never.")
